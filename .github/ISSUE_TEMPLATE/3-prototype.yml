@@ -1,12 +1,12 @@
 name: Prototype
-description: Une version jouable pour répondre à un problème précis du jeu de base.
+description: Une version jouable pour répondre à un problème précis du jeu actuel (celui sur main).
 labels: ["prototype"]
 body:
   - type: textarea
     id: probleme
     attributes:
-      label: Quel problème du jeu de base ça résout
-      description: Le problème précis du jeu principal auquel ce prototype répond.
+      label: Quel problème du jeu actuel ça résout
+      description: Le problème précis du jeu tel qu'il est sur main, auquel ce prototype répond.
     validations:
       required: true
   - type: textarea
