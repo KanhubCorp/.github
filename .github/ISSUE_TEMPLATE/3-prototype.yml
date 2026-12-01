@@ -1,0 +1,29 @@
+name: Prototype
+description: Une version jouable pour répondre à un problème précis du jeu de base.
+labels: ["prototype"]
+body:
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Quel problème du jeu de base ça résout
+      description: Le problème précis du jeu principal auquel ce prototype répond.
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: L'idée du prototype
+    validations:
+      required: true
+  - type: textarea
+    id: critere
+    attributes:
+      label: Comment on saura si ça marche
+      description: Ce qu'on regarde en y jouant pour garder l'idée ou l'écarter.
+    validations:
+      required: true
+  - type: input
+    id: discussion
+    attributes:
+      label: Discussion liée
+      description: Le lien vers la Discussion où l'idée a été proposée, s'il y en a une.

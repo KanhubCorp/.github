@@ -1,0 +1,30 @@
+name: Tâche
+description: Un travail décidé à deux, à faire dans une ou plusieurs PR.
+labels: ["tâche"]
+body:
+  - type: input
+    id: decision
+    attributes:
+      label: Où ça a été décidé
+      description: Le lien vers la Discussion (ou le commentaire) où on a dit oui tous les deux.
+      placeholder: https://github.com/KanhubCorp/…/discussions/…
+    validations:
+      required: true
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Ce qu'il faut faire
+    validations:
+      required: true
+  - type: textarea
+    id: fini
+    attributes:
+      label: C'est fini quand
+      description: Ce qu'on doit pouvoir constater pour fermer l'issue.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Pistes, contraintes, ce qui reste à trancher.

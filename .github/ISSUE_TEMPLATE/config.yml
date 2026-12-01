@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Une idée ou une question
+    url: https://github.com/KanhubCorp/Fluxidle/discussions/categories/general
+    about: Une idée pas encore décidée se discute d'abord dans General. L'issue vient une fois la décision prise.
