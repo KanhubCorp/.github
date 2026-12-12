@@ -1,9 +1,9 @@
 # KanhubCorp
 
-On fait des jeux, à deux.
+On fait des projets, à deux : des jeux, des SaaS, des scripts, des boîtes à outils, des logiciels…
 
-- **Jeu principal : Fluxidle** — un idle tower defense dont le flux est fait d'événements réels (Wikipédia,
+- **Projet principal : Fluxidle** — un idle tower defense dont le flux est fait d'événements réels (Wikipédia,
   Bluesky, crypto, GitHub…).
-- **Mini-jeux** : un dépôt par concept, pour essayer une idée sans toucher au jeu principal.
+- **Les autres projets** : un dépôt par projet, pour avancer une idée sans toucher au projet principal.
 
-Les dépôts sont rangés par tag : `jeu-principal`, `mini-jeu`.
+Les dépôts sont rangés par tag de type : `jeu`, `saas`, `outil`, `script`, et `principal` pour le projet principal.

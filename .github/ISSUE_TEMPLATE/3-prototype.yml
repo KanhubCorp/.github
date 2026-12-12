@@ -1,12 +1,12 @@
 name: Prototype
-description: Une version jouable pour répondre à un problème précis du jeu actuel (celui sur main).
+description: Une version qu'on peut essayer, pour répondre à un problème précis du projet actuel (celui sur main).
 labels: ["prototype"]
 body:
   - type: textarea
     id: probleme
     attributes:
-      label: Quel problème du jeu actuel ça résout
-      description: Le problème précis du jeu tel qu'il est sur main, auquel ce prototype répond.
+      label: Quel problème du projet actuel ça résout
+      description: Le problème précis du projet tel qu'il est sur main, auquel ce prototype répond.
     validations:
       required: true
   - type: textarea
@@ -19,7 +19,7 @@ body:
     id: critere
     attributes:
       label: Comment on saura si ça marche
-      description: Ce qu'on regarde en y jouant pour garder l'idée ou l'écarter.
+      description: Ce qu'on regarde en l'essayant pour garder l'idée ou l'écarter.
     validations:
       required: true
   - type: input

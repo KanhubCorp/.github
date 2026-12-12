@@ -8,7 +8,8 @@ Ce que GitHub applique à tous les dépôts de l'orga, sans avoir à le copier d
 
 Un dépôt qui a ses propres modèles garde les siens : ceux d'ici ne servent que là où il n'y en a pas.
 
-`modeles/README-jeu.md` est le modèle de README d'un jeu, à copier en créant un dépôt.
+`modeles/README-projet.md` est le modèle de README d'un projet. Pour créer un dépôt, le plus simple est de partir du
+dépôt modèle [modele-projet](https://github.com/KanhubCorp/modele-projet) (bouton *Use this template*), qui l'inclut.
 
 Ce dépôt doit rester **public** : GitHub n'applique ses modèles aux autres dépôts qu'à cette condition. Rien du code
-des jeux n'y va.
+des projets n'y va.
