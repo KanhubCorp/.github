@@ -1,6 +1,6 @@
 name: Prototype
 description: Une version jouable pour répondre à un problème précis du jeu actuel (celui sur main).
-labels: ["prototype"]
+type: Prototype
 body:
   - type: textarea
     id: probleme
