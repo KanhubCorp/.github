@@ -1,6 +1,6 @@
 name: Tâche
 description: Un travail décidé à deux, à faire dans une ou plusieurs PR.
-labels: ["tâche"]
+type: Tâche
 body:
   - type: input
     id: decision
