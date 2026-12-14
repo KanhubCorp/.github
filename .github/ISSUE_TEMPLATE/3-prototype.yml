@@ -1,6 +1,6 @@
 name: Prototype
 description: Une version qu'on peut essayer, pour répondre à un problème précis du projet actuel (celui sur main).
-labels: ["prototype"]
+type: Prototype
 body:
   - type: textarea
     id: probleme
